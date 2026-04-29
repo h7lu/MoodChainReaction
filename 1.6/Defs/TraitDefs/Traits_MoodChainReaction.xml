@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <TraitDef>
+    <defName>MCR_Idiot</defName>
+    <commonality>0.4</commonality>
+    <degreeDatas>
+      <li>
+        <label>idiot</label>
+        <description>{PAWN_nameDef} has a severe cognitive handicap, learns poorly, and consistently performs badly across all skills.</description>
+        <statOffsets>
+          <GlobalLearningFactor>-0.75</GlobalLearningFactor>
+          <Mood>12</Mood>
+        </statOffsets>
+        <skillGains>
+          <Shooting>-12</Shooting>
+          <Melee>-12</Melee>
+          <Construction>-12</Construction>
+          <Mining>-12</Mining>
+          <Cooking>-12</Cooking>
+          <Plants>-12</Plants>
+          <Animals>-12</Animals>
+          <Crafting>-12</Crafting>
+          <Artistic>-12</Artistic>
+          <Medical>-12</Medical>
+          <Social>-12</Social>
+          <Intellectual>-12</Intellectual>
+        </skillGains>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+</Defs>

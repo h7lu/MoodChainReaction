@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <AbilityDef>
+    <defName>MCR_BellyLaugh</defName>
+    <label>belly laugh</label>
+    <description>Break into uncontrollable laughter, spreading it to everyone nearby.</description>
+    <iconPath>ability_bellylaugh</iconPath>
+    <jobDef>CastAbilityOnThing</jobDef>
+    <displayOrder>5600</displayOrder>
+    <targetRequired>false</targetRequired>
+    <hostile>false</hostile>
+    <verbProperties>
+      <range>1.5</range>
+      <warmupTime>0.2</warmupTime>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="MoodChainReaction.CompProperties_AbilityBellyLaugh">
+        <compClass>MoodChainReaction.CompAbilityEffect_BellyLaugh</compClass>
+        <durationTicks>1200</durationTicks>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

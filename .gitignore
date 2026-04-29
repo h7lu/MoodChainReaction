@@ -1,0 +1,5 @@
+.vscode/
+Docs/
+1.6/Source/**/bin/
+1.6/Source/**/obj/
+1.6/Assemblies/net472/

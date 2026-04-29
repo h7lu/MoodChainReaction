@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <MentalStateDef Name="MCR_BellyLaughing" ParentName="BaseMentalState">
+    <defName>MCR_BellyLaughing</defName>
+    <stateClass>MoodChainReaction.MentalState_BellyLaugh</stateClass>
+    <label>laughing</label>
+    <baseInspectLine>Mental state: Laughing</baseInspectLine>
+    <stopsJobs>true</stopsJobs>
+    <recoverFromSleep>false</recoverFromSleep>
+    <isAggro>false</isAggro>
+  </MentalStateDef>
+</Defs>

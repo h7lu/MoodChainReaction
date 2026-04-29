@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.6", "1.6", "{1640E604-1C96-E1F8-7D03-C37B102D04BD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{C24882D8-316D-68B7-6D84-A8431DED26BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoodChainReaction", "1.6\Source\MoodChainReaction\MoodChainReaction.csproj", "{FA9CE6B3-6AD1-8D3D-9314-BDE2A7F47151}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA9CE6B3-6AD1-8D3D-9314-BDE2A7F47151}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA9CE6B3-6AD1-8D3D-9314-BDE2A7F47151}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA9CE6B3-6AD1-8D3D-9314-BDE2A7F47151}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA9CE6B3-6AD1-8D3D-9314-BDE2A7F47151}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C24882D8-316D-68B7-6D84-A8431DED26BA} = {1640E604-1C96-E1F8-7D03-C37B102D04BD}
+		{FA9CE6B3-6AD1-8D3D-9314-BDE2A7F47151} = {C24882D8-316D-68B7-6D84-A8431DED26BA}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {29FB18DC-FF33-4B08-8998-67CCA84A1FD6}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThoughtDef>
+    <defName>MCR_MyFriendIsHappy</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>my friend is happy</label>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_MyGoodFriendIsHappy</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>my good friend is happy</label>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_ADislikableGuyIsHappy</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>a dislikable guy is happy</label>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_MyEnemyIsHappy</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>my enemy is happy</label>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_MyFriendIsSad</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>my friend is sad</label>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_MyGoodFriendIsSad</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>my good friend is sad</label>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_ADislikableGuyIsSad</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>a dislikable guy is sad</label>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_MyEnemyIsSad</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimitForSameOtherPawn>1</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>my enemy is sad</label>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_CannotHelpLaughing</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>0.2</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>cannot help laughing</label>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>MCR_LaughedSoHard</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>0.5</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>laughed so hard</label>
+        <baseMoodEffect>20</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>
